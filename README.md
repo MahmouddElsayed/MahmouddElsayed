@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mahmoud Ahmed Elsayed 👋
 
-<!--
-**MahmouddElsayed/MahmouddElsayed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analysis student building skills in **Excel, Power Query, and PivotTables**.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+- Learning data analysis and dashboard design
+- Studying database fundamentals (RDBMS, SQL, ERD)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured project
+**[Hotel Bookings Dashboard](https://github.com/MahmouddElsayed/hotel-bookings-excel-dashboard)**: analysis of 119K hotel bookings in Excel (Power Query, PivotTables, Slicers).
+Key finding: 37% of bookings are cancelled, about 16.7M of 42.7M revenue lost.
+
+## 🛠️ Tools
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-F49400?style=flat)
+![SQL](https://img.shields.io/badge/SQL-learning-007CB4?style=flat)
+
+## 📫 Connect
+[LinkedIn](https://www.linkedin.com/in/mahmoud-ahmed-elsayed-6405603b9)
